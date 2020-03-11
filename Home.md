@@ -34,6 +34,15 @@ A really cool graphic
 This is mostly a reference documentation. See examples what you can do.
 All extensibility points live in the `SoapCore.Extensibility` namespace.
 
+# ISoapMessageFilter
+A unified filter.
+
+Determine: should context be really shared or not? Currently shared, because I can't ensure modification of context properties after use. Message is not immutable, so tough luck.
+
+Exception handling: Filters shouldn't catch exceptions that bubble from downstream.
+If something is wrong, change message, don't call next or throw exception.
+
+
 ## IAsyncMessageFilter
 ## IMessageFilter
 ## IMessageInspector
