@@ -34,6 +34,12 @@ A really cool graphic
 This is mostly a reference documentation. See examples what you can do.
 All extensibility points live in the `SoapCore.Extensibility` namespace.
 
+## IAsyncMessageFilter
+## IMessageFilter
+## IMessageInspector
+## IMessageInspector2
+Replaced by `ISoapMessageFilter`.
+
 ## ExceptionTransformer
 Can create a custom string for your fault if specified.
 If not specified, use logic from FaultBodyWriter (i.e. take inner exception message, exception message ).
@@ -45,11 +51,8 @@ Issues
 * Is not an interface
 * overlapping with the IFaultExceptionTransformer, but just a little
 
-## IAsyncMessageFilter
-## IMessageFilter
 ## IFaultExceptionTransformer
-## IMessageInspector
-## IMessageInspector2 
+ 
 ## IModelBindingFilter
 ## IOperationInvoker
 ## IOperationServiceTuner
