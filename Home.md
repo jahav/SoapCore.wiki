@@ -1,6 +1,8 @@
 # SoapCore
 Server side SOAP services for .NET Core.
 
+TODO: #warning add logging if fault detail isnt data contract
+
 ## Setup
 Lorem ipsum
 
