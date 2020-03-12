@@ -87,3 +87,4 @@ modelBindingOutput)
 
 ## ISoapModelBounder
 I need to share state between points.
+OnModelBound(operation.DispatchMethod, arguments)
