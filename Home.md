@@ -3,6 +3,14 @@ Server side SOAP services for .NET Core.
 
 TODO: #warning add logging if fault detail isnt data contract
 
+Breaking changes:
+MessageInspector.BeforeSendReply
+originally it could modify the message before it was writtern to stream.
+Then it was written to stream and statuscode
+then filters were run.
+
+Probably write a filter between legacy inspecotor and message filter :)
+
 ## Setup
 Lorem ipsum
 
