@@ -78,6 +78,12 @@ Issues
 ## IModelBindingFilter
 ## IOperationInvoker
 ## IOperationServiceTuner
-## ISoapModelBounder
+## ServiceActionFilter
+actionFilter.OnSoapActionExecuting(
+operation.Name,
+arguments,
+httpContext,
+modelBindingOutput)
 
+## ISoapModelBounder
 I need to share state between points.
