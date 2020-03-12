@@ -11,6 +11,9 @@ then filters were run.
 
 Probably write a filter between legacy inspecotor and message filter :)
 
+## FAQ
+Why dont' include HttpCOntext into filters? Because filters manipulate the messages, notthe underlaying transport protocol. Keep it independent
+
 ## Setup
 Lorem ipsum
 
