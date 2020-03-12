@@ -77,7 +77,7 @@ Issues
  
 ## IModelBindingFilter
 ## IOperationInvoker
-## IOperationServiceTuner
+
 ## ServiceActionFilter
 actionFilter.OnSoapActionExecuting(
 operation.Name,
@@ -88,3 +88,8 @@ modelBindingOutput)
 ## ISoapModelBounder
 I need to share state between points.
 OnModelBound(operation.DispatchMethod, arguments)
+
+## IOperationServiceTuner
+operationTuner.Tune(httpContext,
+serviceInstance,
+operation)
