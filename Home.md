@@ -7,7 +7,7 @@ Breaking changes:
 MessageInspector.BeforeSendReply
 originally it could modify the message before it was writtern to stream.
 Then it was written to stream and statuscode
-then filters were run.
+then filters were run. Basically in one part it acted as SoapFilter and in other as operationfilter
 
 Probably write a filter between legacy inspecotor and message filter :)
 
